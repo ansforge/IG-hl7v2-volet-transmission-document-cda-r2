@@ -1,0 +1,26 @@
+# ans.hl7v2.fr.trans-cda-r2#2.1.3: Volet de transmission d'un document CDA-R2 en HL7v2
+
+## Pages
+
+* [Accueil](index.md)
+* [Exemples de messages](exemples.md)
+* [Lien entre l'en-tête CDA et les métadonnées XDS](lien-entete-cda-meta-xds.md)
+* [Documents de référence](doc-ref.md)
+* [Historique des versions](change-log.md)
+* [Test](testplan.md)
+* [Table MetaDMP/MSS](meta-dmp-mss.md)
+* [Volume 2 : Détail des transactions](volume2.md)
+* [Error codes](error-codes.md)
+* [Table AckMetierZAM](ack-metier-zam.md)
+* [Glossaire](glossaire.md)
+* [Mapping VIHF et XDS](mapping.md)
+* [Mapping message MSS](mapping-mss.md)
+* [Téléchargements](download.md)
+* [Volume 1 : Etude fonctionnelle](volume1.md)
+* [Artifacts Summary](artifacts.md)
+
+## Resources
+
+### ImplementationGuides
+
+* [Volet de transmission d'un document CDA-R2 en HL7v2](index.md)

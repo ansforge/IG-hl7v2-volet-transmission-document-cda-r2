@@ -1,0 +1,62 @@
+{
+  "date" : "Mon, 03 Mar, 2025 16:55:11 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [
+    {
+      "name" : "/fsh-generated/resources/ImplementationGuide-ans.hl7v2.fr.trans-cda-r2.json",
+      "size" : 3449,
+      "processes" : [
+        {
+          "activity" : "load",
+          "start" : 21,
+          "length" : 40
+        },
+        {
+          "activity" : "checkR4R4B",
+          "start" : 22,
+          "length" : 5
+        },
+        {
+          "activity" : "generateNarratives",
+          "start" : 22,
+          "length" : 209
+        },
+        {
+          "activity" : "validate",
+          "start" : 22,
+          "length" : 1218
+        },
+        {
+          "activity" : "scanForUsageStats",
+          "start" : 25,
+          "length" : 1
+        },
+        {
+          "activity" : "generate1",
+          "start" : 25,
+          "length" : 80
+        },
+        {
+          "activity" : "generate2",
+          "start" : 28,
+          "length" : 100
+        },
+        {
+          "activity" : "generateExampleZip",
+          "start" : 34,
+          "length" : 1
+        },
+        {
+          "activity" : "generateValidationPack",
+          "start" : 34,
+          "length" : 2
+        },
+        {
+          "activity" : "scanExamplesForR5",
+          "start" : 37,
+          "length" : 1
+        }
+      ]
+    }
+  ]
+}
